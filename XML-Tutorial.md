@@ -26,6 +26,7 @@ To understand how it works let's go through some key terms associated with XML
 
 let us consider the following example for creating a marksheet for a student named **John**. 
 
+![marksheet](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml2.png)
 
 
 1. The document must contain a **root** element. In this case **< marksheet >**
@@ -72,9 +73,42 @@ In XML, developers define elements Hence, it may result in conflicts if differen
 
 XML Namespace helps in resolving this conflict using a **Prefix**
 
-For E.g 
+For E.g Both the tables mentioned below have the same element <table> but different content. 
+        
+![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml3.png)
 
-![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml2.png)
+This may create conflict when the user or application tries to read it.
+
+To avoid the conflict prefix **< h:td >** and **< f:table >** are used
+
+![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml3.png)
+
+This way both the tables will have different names.
+
+### The xmlns Attribute 
+
+To use a prefix in XML, a namespace for the prefix must be defined.
+
+Here xmlns:prefix="URI"
+
+Fig 
+
+A namespace defined for element associates all child elements with the same prefix. 
+
+Fig
+
+### Default Namespaces
+
+Default namespace helps to avoid using all prefixes in all the child elements. 
+
+> **xmlns="namespaceURI"**
+
+Fig
+
+
+
+
+
 
 
 
