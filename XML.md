@@ -62,9 +62,19 @@ XML attributes must be within **("")**
 
 > **< book category='childern' >Fiction/ book>**
 
-If the attribute value contains double quote( "" ) in the original text then use single quote (' ').
+If the attribute value contains a double quote( "" ) in the original text then use single quote (' ').
 
 > **< book name='harry "The chosen one" Potter'>**
+
+### XML Namespace
+
+In XML, developers define elements Hence, it may result in conflicts if different XML documents are merged from different applications. 
+
+XML Namespace helps in resolving this conflict using a **Prefix**
+
+For E.g 
+
+
 
 
 
