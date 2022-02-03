@@ -14,6 +14,21 @@ XML is -
 * independent of software or hardware
 * Can be read by machine as well as human
 
+![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
+
+## Working with XML
+
+XML is a structured database used to communicate between two applications. 
+
+![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
+
+To understand how it works let us consider the following example. 
+
+Suppose I want to create a student's marksheet 
+
+
+
+
 
 
 
