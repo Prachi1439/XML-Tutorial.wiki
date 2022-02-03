@@ -74,6 +74,8 @@ XML Namespace helps in resolving this conflict using a **Prefix**
 
 For E.g 
 
+![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml2.png)
+
 
 
 
