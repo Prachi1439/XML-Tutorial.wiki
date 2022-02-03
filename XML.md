@@ -14,17 +14,46 @@ XML is -
 * independent of software or hardware
 * Can be read by machine as well as human
 
-![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
-
 ## Working with XML
 
-XML is a structured database used to communicate between two applications. 
+XML is a structured database which is used to communicate between two applications. 
 
 ![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
 
-To understand how it works let us consider the following example. 
+To understand how it works let's go through some key terms associated with XML
 
-Suppose I want to create a student's marksheet 
+### XML Syntex
+
+let us consider the following example for creating a marksheet for a student named **John**. 
+
+
+
+1. The document must contain a **root** element. In this case **< marksheet >**
+1. All elements must have a closing tag. **< marks >**30/50**< /marks >**
+1. XML tags are case-sensitive. So opening and closing tags must be written in the same case. < **marks** >30/50</ **marks** >
+1. XML elements must be properly nested **< subject lang="en" >Science</ subject >**
+
+### XML Elements
+
+XML element is everything from the start tag to the end tag. 
+
+An element can contain
+
+* Text
+* Attribute 
+* other elements
+* or mix of above like the given example 
+
+> **< name >John< name >
+> **< subject lang="en" >Science</ subject >**
+> **< marks >30/50</ marks >**
+
+In the above example **< name >** and **< marks >** contain text such as **John** and **30/50**
+
+
+   
+   
+
 
 
 
