@@ -4,7 +4,7 @@ Welcome to the XML-Tutorial wiki!
 
 **XML** stands for  **eXtensible Markup Language**
 
-XML uses tags <> or marks to store data hence **Markup**. These tags are not predefined and can be user created hence **Extensible**
+XML uses tags <> or marks to store data hence **Markup**. These tags are not predefined and can be user-created hence **Extensible**
            
 XML is - 
 * W3C recommended 
@@ -16,7 +16,7 @@ XML is -
 
 ## Working with XML
 
-XML is a structured database which is used to communicate between two applications. 
+XML is a structured database that is used to communicate between two applications. 
 
 ![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
 
@@ -44,11 +44,28 @@ An element can contain
 * other elements
 * or mix of above like the given example 
 
-> **< name >John< name >
+> **< name >John< name >**
+
 > **< subject lang="en" >Science</ subject >**
+
 > **< marks >30/50</ marks >**
 
 In the above example **< name >** and **< marks >** contain text such as **John** and **30/50**
+
+**Subject** has an attribute **language** which shows it's in **English**
+
+### XML Attributes
+
+XML attributes must be within **("")** 
+
+> **< subject lang="en" >Science</ subject >**
+
+> **< book category='childern' >Fiction/ book>**
+
+If the attribute value contains double quote( "" ) in the original text then use single quote (' ').
+
+> **< book name='harry "The chosen one" Potter'>**
+
 
 
    
