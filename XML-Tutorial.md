@@ -92,7 +92,7 @@ XML Namespace helps in resolving this conflict using a **Prefix**
 
 For E.g Both the tables mentioned below have the same element <table> but different content. 
         
-![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml3.png)
+
 
 This may create conflict when the user or application tries to read it.
 
