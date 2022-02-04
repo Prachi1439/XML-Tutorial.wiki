@@ -67,6 +67,21 @@ If the attribute value contains a double quote( "" ) in the original text then u
 
 > **< book name='harry "The chosen one" Potter'>**
 
+
+### XML Attribute Vs Element
+
+Fig
+
+In the above example, gender is used as an attribute and element both as there is no rule to define an element. 
+
+This confusion can be avoided by understanding the basic differences between **Attribute** and **Element**
+
+| Elements     | Attribute     |
+|:-------------|---------------|
+| Elements contains **multiple values** | Attributes cannot |
+| Elements can contain **tree structure** | Attributes cannot |
+| Can be easily expandable for future use | Attributes cannot be expandable |
+
 ### XML Namespace
 
 In XML, developers define elements Hence, it may result in conflicts if different XML documents are merged from different applications. 
