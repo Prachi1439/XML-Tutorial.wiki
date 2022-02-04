@@ -1,7 +1,7 @@
 # Welcome to the XML-Tutorial wiki!
 
 ## Table of Contents
-1. [What is XML?](#What-is-XML?)
+1. [What is XML ?](#What-is-XML-?)
 1. [Working with XML](#Working-with-XML)
 1. [XML Syntex](#XML-Syntex)
 1. [XML Elements](#XML-Elements)
@@ -12,7 +12,7 @@
 1. [XML Schema(XSD)](#XML-Scema(XSD) )
 1. [References](#References)
 
-## What is XML?
+## What is XML ?
 
 **XML** stands for  **eXtensible Markup Language**
 
