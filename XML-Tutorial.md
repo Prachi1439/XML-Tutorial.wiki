@@ -98,7 +98,7 @@ This may create conflict when the user or application tries to read it.
 
 To avoid the conflict prefix **< h:td >** and **< f:table >** are used
 
-![namespace1](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml4.png)
+![space1](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml4.png)
 
 This way both the tables will have different names.
 
