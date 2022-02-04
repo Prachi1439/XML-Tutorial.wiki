@@ -4,7 +4,7 @@ Welcome to the XML-Tutorial wiki!
 
 **XML** stands for  **eXtensible Markup Language**
 
-XML uses tags <> or marks to store data hence **Markup**. These tags are not predefined and can be user-created hence **Extensible**
+XML uses tags <> or marks to store data, hence **Markup**. These tags are not predefined and can be user-created hence **Extensible**
            
 XML is - 
 * W3C recommended 
@@ -36,7 +36,7 @@ let us consider the following example for creating a marksheet for a student nam
 
 ### XML Elements
 
-XML element is everything from the start tag to the end tag. 
+An XML element is everything from the start tag to the end tag. 
 
 An element can contain
 
@@ -65,12 +65,14 @@ XML attributes must be within **("")**
 
 If the attribute value contains a double quote( "" ) in the original text then use single quote (' ').
 
+For e.g
+
 > **< book name='harry "The chosen one" Potter'>**
 
 
 ### XML Attribute Vs Element
 
-Fig
+![differnce](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml8.png)
 
 In the above example, gender is used as an attribute and element both as there is no rule to define an element. 
 
@@ -96,7 +98,7 @@ This may create conflict when the user or application tries to read it.
 
 To avoid the conflict prefix **< h:td >** and **< f:table >** are used
 
-![namespace](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml3.png)
+![namespace1](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml4.png)
 
 This way both the tables will have different names.
 
@@ -106,11 +108,11 @@ To use a prefix in XML, a namespace for the prefix must be defined.
 
 Here xmlns:prefix="URI"
 
-Fig 
+![prefix](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml5.png)
 
 A namespace defined for element associates all child elements with the same prefix. 
 
-Fig
+![prefixchild](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml6.png)
 
 ### Default Namespaces
 
@@ -118,7 +120,7 @@ Default namespace helps to avoid using all prefixes in all the child elements.
 
 > **xmlns="namespaceURI"**
 
-Fig 
+![default](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml7.png)
 
 ### XMl Schema(XSD)
 
@@ -133,11 +135,11 @@ An XML Schema is an easier way to :
 
 So here is a "well-formed" XML document for a student's Marksheet 
 
-Fig
+![schema](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml9.png)
 
 This XML document when converted into XSD (XML schema Definition) will look like this. 
 
-Fig  
+![XSD](https://github.com/Prachi1439/XML-Tutorial/blob/main/xml10.png)
 
 
 
