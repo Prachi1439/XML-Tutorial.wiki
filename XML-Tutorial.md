@@ -118,7 +118,29 @@ Default namespace helps to avoid using all prefixes in all the child elements.
 
 > **xmlns="namespaceURI"**
 
+Fig 
+
+### XMl Schema(XSD)
+
+AN XML schema describes a "well-formed" and " a valid" XML document. As XML Schema is written in XML, it eliminates the need to learn any new language. 
+
+An XML Schema is an easier way to : 
+
+* describe document content
+* define restriction on data
+* validate data
+* Convert data between different data types.
+
+So here is a "well-formed" XML document for a student's Marksheet 
+
 Fig
+
+This XML document when converted into XSD (XML schema Definition) will look like this. 
+
+Fig  
+
+
+
 
 
 
