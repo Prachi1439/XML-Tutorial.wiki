@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [What is XML ?](#What-is-XML-?)
 1. [Working with XML](#Working-with-XML)
-1. [XML Syntex](#XML-Syntex)
+1. [XML Syntax](#XML-Syntax)
 1. [XML Elements](#XML-Elements)
 1. [XML Attributes](#XML-Attributes)
 1. [XML Attribute Vs Element](#XML-Attribute-Vs-Element)
@@ -34,7 +34,7 @@ XML is a structured database that is used to communicate between two application
 
 To understand how it works let's go through some key terms associated with XML
 
-### XML Syntex
+### XML Syntax
 
 let us consider the following example for creating a marksheet for a student named **John**. 
 
