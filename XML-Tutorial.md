@@ -9,7 +9,7 @@
 1. [XML Attribute Vs Element](#XML-Attribute-Vs-Element)
 1. [XML Namespace](#XML-Namespace)
 1. [Default Namespaces](#Default-Namespaces)
-1. [XML Schema(XSD)](#XML-Scema(XSD) )
+1. [XML Schema(XSD)](#XML-Schema(XSD))
 1. [References](#References)
 
 ## What is XML ?
